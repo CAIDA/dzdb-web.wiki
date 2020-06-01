@@ -76,7 +76,9 @@ ssh-keygen -f "/home/username/.ssh/known_hosts" -R "hostname"
 ## **Puppet - Automated App Redeployment**
 A puppet agent polls for a change in the dzdb-web repository every 5 minutes when it detects a change to the respective branch, it will then redeploy the application.
 
-## **app-redeploy.sh script**
+## **Bash Script - Manual App Redeployment**
+
+### **app-redeploy.sh script**
 A script that redeploys the application. (_make docker_ --> _docker-compose up_)
 
 ### Run this script to manually redeploy the application: 
