@@ -76,7 +76,7 @@ ssh-keygen -f "/home/username/.ssh/known_hosts" -R "hostname"
 ## **app-redeploy.sh script**
 A script that redeploys the application. (_make docker_ --> _docker-compose up_)
 
-### Run this command to manually redeploy the application: 
+### Run this script to manually redeploy the application: 
 ~~~
 app-redeploy.sh dzdb-web [dev/test/prod]
 ~~~
