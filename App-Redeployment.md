@@ -74,7 +74,7 @@ ssh-keygen -f "/home/username/.ssh/known_hosts" -R "hostname"
 | Web | [test.dzdb.caida.org](http://test.dzdb.caida.org/)  | `10.240.103.10` | dzdb-web:master | [dzdb-web](https://github.com/CAIDA/dzdb-deploy/blob/master/heat/dzdb-app-web.heat.yaml) |
 
 ## **app-redeploy.sh script**
-A script that redeploys the application.
+A script that redeploys the application. (_make docker_ --> _docker-compose up_)
 
 ### Run this command to manually redeploy the application: 
 ~~~
