@@ -73,6 +73,9 @@ ssh-keygen -f "/home/username/.ssh/known_hosts" -R "hostname"
 | Web | [dev.dzdb.caida.org](http://dev.dzdb.caida.org/) | `10.240.102.10` | dzdb-web:master | [dzdb-web](https://github.com/CAIDA/dzdb-deploy/blob/master/heat/dzdb-app-web.heat.yaml) |
 | Web | [test.dzdb.caida.org](http://test.dzdb.caida.org/)  | `10.240.103.10` | dzdb-web:master | [dzdb-web](https://github.com/CAIDA/dzdb-deploy/blob/master/heat/dzdb-app-web.heat.yaml) |
 
+## **Puppet - Automated App Redeployment**
+A puppet agent polls for a change in the dzdb-web repository every 5 minutes and when it detects a change or update to the respective branch, it will then redeploy the application.
+
 ## **app-redeploy.sh script**
 A script that redeploys the application. (_make docker_ --> _docker-compose up_)
 
