@@ -1,5 +1,3 @@
-## SSH Guide
-
 **SSH Configuration File**
 <details><summary>Examples</summary>
 
