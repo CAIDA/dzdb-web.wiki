@@ -3,7 +3,7 @@ This wiki lists the DZDB endpoints and corresponding links to their website page
 ## Auth
 
 - https://api.dns.coffee/doc/#/auth/auth_validate
-    - 
+    - None
 
 ## Domains
 
@@ -14,22 +14,22 @@ This wiki lists the DZDB endpoints and corresponding links to their website page
 - https://api.dns.coffee/doc/#/domains/domain_current_nameservers
     - https://dns.coffee/domains/YLYOFB45N.COM
 - https://api.dns.coffee/doc/#/domains/random_domain
-    - 
+    - None
 
 ## Feeds
 
 - https://api.dns.coffee/doc/#/feeds/feeds_domains_moved
-    -
+    - None
 - https://api.dns.coffee/doc/#/feeds/feeds_domains_new
-    -
+    - None
 - https://api.dns.coffee/doc/#/feeds/feeds_domains_old
-    -
+    - None
 - https://api.dns.coffee/doc/#/feeds/feeds_nameservers_moved
-    -
+    - None
 - https://api.dns.coffee/doc/#/feeds/feeds_nameservers_new
-    -
+    - None
 - https://api.dns.coffee/doc/#/feeds/feeds_nameservers_old
-    -
+    - None
 
 ## IP
 
