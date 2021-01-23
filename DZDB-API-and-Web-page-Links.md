@@ -1,10 +1,12 @@
 This wiki lists the DZDB endpoints and corresponding links to their website page.
 
-**Auth**
+## Auth
+
 - https://api.dns.coffee/doc/#/auth/auth_validate
     - 
 
-**Domains**
+## Domains
+
 - https://api.dns.coffee/doc/#/domains/domain_info
     - https://dns.coffee/domains/YLYOFB45N.COM
 - https://api.dns.coffee/doc/#/domains/domain_archive_nameservers
@@ -14,7 +16,8 @@ This wiki lists the DZDB endpoints and corresponding links to their website page
 - https://api.dns.coffee/doc/#/domains/random_domain
     - 
 
-**Feeds**
+## Feeds
+
 - https://api.dns.coffee/doc/#/feeds/feeds_domains_moved
     -
 - https://api.dns.coffee/doc/#/feeds/feeds_domains_new
@@ -28,7 +31,8 @@ This wiki lists the DZDB endpoints and corresponding links to their website page
 - https://api.dns.coffee/doc/#/feeds/feeds_nameservers_old
     -
 
-**IP**
+## IP
+
 - https://api.dns.coffee/doc/#/ip/ip_info
     - https://dns.coffee/ip/127.0.0.1
 - https://api.dns.coffee/doc/#/ip/ip_archive_nameservers
@@ -36,7 +40,8 @@ This wiki lists the DZDB endpoints and corresponding links to their website page
 - https://api.dns.coffee/doc/#/ip/ip_current_nameservers
     - https://dns.coffee/ip/127.0.0.1
 
-**Nameservers **
+## Nameservers
+
 - https://api.dns.coffee/doc/#/nameservers/nameserver_info
     - https://dns.coffee/nameservers/NS1.EXAMPLE.COM
 - https://api.dns.coffee/doc/#/nameservers/nameserver_archive_domains
@@ -52,7 +57,8 @@ This wiki lists the DZDB endpoints and corresponding links to their website page
 - https://api.dns.coffee/doc/#/nameservers/nameserver_current_ipv6
     - https://dns.coffee/nameservers/NS1.EXAMPLE.COM
 
-**Zones**
+## Zones
+
 - https://api.dns.coffee/doc/#/zones/zone_info
     - https://dns.coffee/zones/com
 - https://api.dns.coffee/doc/#/zones/zone_archive_nameservers
