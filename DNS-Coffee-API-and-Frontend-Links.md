@@ -1,4 +1,4 @@
-This wiki lists the DZDB endpoints and corresponding links to their website page. Some of the endpoints may lead to the same web page or not have one at all.
+This wiki lists the DNS Coffee endpoints and corresponding links to their website page. Some of the endpoints may lead to the same web page or not have one at all.
 
 ## Auth
 
